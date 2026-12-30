@@ -7,6 +7,7 @@ topology and quantum geometry do to them.
 <p>
   <a href="https://orcid.org/0000-0003-1401-2531"><img src="https://img.shields.io/badge/ORCID-0000--0003--1401--2531-A6CE39?logo=orcid&logoColor=white" alt="ORCID"></a>
   <a href="https://scholar.google.com/citations?user=rVNq1dAAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-profile-4285F4?logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
+  <a href="https://www.researchgate.net/profile/Guidobeth-Saez"><img src="https://img.shields.io/badge/ResearchGate-profile-00CCBB?logo=researchgate&logoColor=white" alt="ResearchGate"></a>
   <img src="https://img.shields.io/badge/magnons-2166AC" alt="magnons">
   <img src="https://img.shields.io/badge/heat-EE6A33" alt="heat">
   <img src="https://img.shields.io/badge/light-2CA25F" alt="light">
@@ -73,7 +74,7 @@ published result.
 - **Controlled nucleation of hopfions with field pulses** — Sci. Rep. (2026)
 - **Quantized toroidal waves on ferrotoroidal magnets** — Phys. Rev. B 111, 174415 (2025) · [doi](https://doi.org/10.1103/PhysRevB.111.174415)
 
-All publications on [Google Scholar](https://scholar.google.com/citations?user=rVNq1dAAAAAJ) and [ORCID](https://orcid.org/0000-0003-1401-2531).
+All publications on [Google Scholar](https://scholar.google.com/citations?user=rVNq1dAAAAAJ), [ResearchGate](https://www.researchgate.net/profile/Guidobeth-Saez) and [ORCID](https://orcid.org/0000-0003-1401-2531).
 
 ## 🧭 Working on
 
