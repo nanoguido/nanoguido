@@ -32,6 +32,12 @@ library inside FLEUR that hands first-principles Wannier functions to the codes 
 
 ## 🧲 Micromagnetism
 
+<a href="https://github.com/nanoguido/micromagnetism-tools">
+  <img src="logos/magtools_logo.svg" width="420" alt="mag-tools">
+</a>
+
+**[mag-tools](https://github.com/nanoguido/micromagnetism-tools)** — my toolkit around a [mumax³ fork](https://github.com/nanoguido/3) for curved magnets: anisotropy and DMI that follow the surface normal, GPU mode maps, FMR spectra and reproducible cluster runs.
+
 Where I started: magnetization textures in nanowires — modulated permalloy wires, Bloch points and hopfions — and
 now skyrmions on curved, modulated nanotubes. Simulated with
 
@@ -39,7 +45,7 @@ now skyrmions on curved, modulated nanotubes. Simulated with
 |:---:|---|
 | <a href="https://mumax.github.io"><img src="logos/mumax_logo.png" height="56" alt="mumax3"></a> | **mumax³** — GPU-accelerated micromagnetic simulations (Landau–Lifshitz–Gilbert dynamics, finite differences) |
 | <a href="https://math.nist.gov/oommf/"><img src="logos/oommf_logo.gif" height="44" alt="OOMMF"></a> | **OOMMF** — the NIST Object Oriented MicroMagnetic Framework, the reference finite-difference micromagnetic solver |
-| <a href="https://github.com/nanoguido/micromagnetism-tools"><img src="logos/magtools_logo.svg" height="56" alt="mag-tools"></a> | **mag-tools** — my toolkit around a [mumax³ fork](https://github.com/nanoguido/3) for curved magnets: anisotropy and DMI that follow the surface normal, GPU mode maps, FMR spectra and reproducible cluster runs |
+| <a href="https://ubermag.github.io"><img src="logos/ubermag_logo.png" height="48" alt="Ubermag"></a> | **Ubermag** — Python ecosystem to drive micromagnetic simulations (OOMMF, mumax³) from Jupyter: define, run and analyse in one workflow |
 
 <p align="center"><img src="figures/hopfion_modes.png" width="720" alt="Spin-wave modes of a hopfion in a nanocylinder"></p>
 
