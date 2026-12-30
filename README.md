@@ -52,7 +52,10 @@ now skyrmions on curved, modulated nanotubes. Simulated with
 ## 🔭 For fun: Qinetic
 
 <a href="https://github.com/nanoguido/qinetic">
-  <img src="https://raw.githubusercontent.com/nanoguido/qinetic/main/docs/logo/final/qinetic_logo_light.svg" width="360" alt="Qinetic">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nanoguido/qinetic/main/docs/logo/final/qinetic_logo_dark.svg">
+    <img src="https://raw.githubusercontent.com/nanoguido/qinetic/main/docs/logo/final/qinetic_logo_light.svg" width="360" alt="Qinetic">
+  </picture>
 </a>
 
 Quantum kinetic theory of quasiparticle transport: write a material in a text file, get its heat, spin, charge and
